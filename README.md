@@ -16,11 +16,11 @@
 - [blusewill/dwm-blusewill](https://github.com/blusewill/dwm-blusewill) - blusewill&#39;s dwm configuration
 ### 🔨 My recent Pull Requests
 
+- [Update custom-types.ts](https://github.com/hugo-fixit/FixIt/pull/922) on [hugo-fixit/FixIt](https://github.com/hugo-fixit/FixIt)
 - [Config Update Website Update Theme Upgrade](https://github.com/blusewill/website/pull/12) on [blusewill/website](https://github.com/blusewill/website)
 - [Fixes Image on Streamer.bot Article](https://github.com/blusewill/website/pull/11) on [blusewill/website](https://github.com/blusewill/website)
 - [Streamer.bot Article Resource Recommendation](https://github.com/blusewill/website/pull/10) on [blusewill/website](https://github.com/blusewill/website)
 - [Streamer.bot 1.0.0 Article Update](https://github.com/blusewill/website/pull/9) on [blusewill/website](https://github.com/blusewill/website)
-- [Website Image update. New Way to Download Streamer.bot on the website.](https://github.com/blusewill/website/pull/8) on [blusewill/website](https://github.com/blusewill/website)
 ### ⭐ Recent Stars
 
 - [moq-dev/moq](https://github.com/moq-dev/moq) - Media over QUIC: Real-time latency at massive scale
