@@ -3,10 +3,10 @@
 ### 👷 Check out what I'm currently working on
 
 - [blusewill/website](https://github.com/blusewill/website) - blusewill&#39;s Official NEW website
+- [hugo-fixit/FixIt](https://github.com/hugo-fixit/FixIt) - 🔧 A clean, elegant but advanced blog theme for Hugo 一个简洁、优雅且高效的 Hugo 主题
 - [blusewill/taiwan-dns-fliter](https://github.com/blusewill/taiwan-dns-fliter) - Blocks Taiwan&#39;s Scam/Gambling/Phising URL to a blank page.
 - [blusewill/MoQ-Pro-Auto-Switch](https://github.com/blusewill/MoQ-Pro-Auto-Switch) - MoQ-Pro OBS Auto Switch Scene Server
 - [blusewill/seer-pc-updater](https://github.com/blusewill/seer-pc-updater) - 賽爾號台服更新器
-- [blusewill/joy-system](https://github.com/blusewill/joy-system) - The Operating System Only for Joy-English School
 ### 🌱 My latest projects
 
 - [blusewill/taiwan-dns-fliter](https://github.com/blusewill/taiwan-dns-fliter) - Blocks Taiwan&#39;s Scam/Gambling/Phising URL to a blank page.
@@ -30,11 +30,11 @@
 - [igagansingh/astro-wanderer](https://github.com/igagansingh/astro-wanderer) - A personal site theme for Astro — portfolio, blog, and travel photo galleries in one quiet, fast template. Built with opencode.
 ### 📰 Recent Blog Posts
 
+- [UTFG 2027 房價比較](https://blusewill.top/zh-tw/posts/85a8997/)
 - [認親列表](https://blusewill.top/zh-tw/posts/0f04541/)
 - [VPS 應該要買哪家？](https://blusewill.top/zh-tw/posts/cede28f/)
 - [如何保護一個在公網上面的伺服器！](https://blusewill.top/zh-tw/posts/4112316/)
 - [Firefox 的吉祥物 Kit](https://blusewill.top/zh-tw/posts/14042f5/)
-- [我如何直播戶外台？](https://blusewill.top/zh-tw/posts/785489e/)
 ### 📫 How to reach me:
   - Youtube   : <https://youtube.com/@blusewill>
   - Twitch    : <https://twitch.tv/blusewill>
