@@ -2,18 +2,18 @@
 
 ### 👷 Check out what I'm currently working on
 
+- [blusewill/furry-channel-rss-server](https://github.com/blusewill/furry-channel-rss-server) - 
 - [blusewill/website](https://github.com/blusewill/website) - blusewill&#39;s Official NEW website
 - [hugo-fixit/FixIt](https://github.com/hugo-fixit/FixIt) - 🔧 A clean, elegant but advanced blog theme for Hugo 一个简洁、优雅且高效的 Hugo 主题
 - [blusewill/taiwan-dns-fliter](https://github.com/blusewill/taiwan-dns-fliter) - Blocks Taiwan&#39;s Scam/Gambling/Phising URL to a blank page.
 - [blusewill/MoQ-Pro-Auto-Switch](https://github.com/blusewill/MoQ-Pro-Auto-Switch) - MoQ-Pro OBS Auto Switch Scene Server
-- [blusewill/seer-pc-updater](https://github.com/blusewill/seer-pc-updater) - 賽爾號台服更新器
 ### 🌱 My latest projects
 
+- [blusewill/furry-channel-rss-server](https://github.com/blusewill/furry-channel-rss-server) - 
 - [blusewill/taiwan-dns-fliter](https://github.com/blusewill/taiwan-dns-fliter) - Blocks Taiwan&#39;s Scam/Gambling/Phising URL to a blank page.
 - [blusewill/MoQ-Pro-Auto-Switch](https://github.com/blusewill/MoQ-Pro-Auto-Switch) - MoQ-Pro OBS Auto Switch Scene Server
 - [blusewill/seer-pc-updater](https://github.com/blusewill/seer-pc-updater) - 賽爾號台服更新器
 - [blusewill/joy-system](https://github.com/blusewill/joy-system) - The Operating System Only for Joy-English School
-- [blusewill/dwm-blusewill](https://github.com/blusewill/dwm-blusewill) - blusewill&#39;s dwm configuration
 ### 🔨 My recent Pull Requests
 
 - [Update custom-types.ts](https://github.com/hugo-fixit/FixIt/pull/922) on [hugo-fixit/FixIt](https://github.com/hugo-fixit/FixIt)
