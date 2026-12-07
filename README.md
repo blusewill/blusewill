@@ -2,8 +2,8 @@
 
 ### 👷 Check out what I'm currently working on
 
-- [blusewill/furry-channel-rss-server](https://github.com/blusewill/furry-channel-rss-server) - 
 - [blusewill/website](https://github.com/blusewill/website) - blusewill&#39;s Official NEW website
+- [blusewill/furry-channel-rss-server](https://github.com/blusewill/furry-channel-rss-server) - 
 - [hugo-fixit/FixIt](https://github.com/hugo-fixit/FixIt) - 🔧 A clean, elegant but advanced blog theme for Hugo 一个简洁、优雅且高效的 Hugo 主题
 - [blusewill/taiwan-dns-fliter](https://github.com/blusewill/taiwan-dns-fliter) - Blocks Taiwan&#39;s Scam/Gambling/Phising URL to a blank page.
 - [blusewill/MoQ-Pro-Auto-Switch](https://github.com/blusewill/MoQ-Pro-Auto-Switch) - MoQ-Pro OBS Auto Switch Scene Server
@@ -30,11 +30,11 @@
 - [igagansingh/astro-wanderer](https://github.com/igagansingh/astro-wanderer) - A personal site theme for Astro — portfolio, blog, and travel photo galleries in one quiet, fast template. Built with opencode.
 ### 📰 Recent Blog Posts
 
+- [RSS](https://blusewill.top/zh-tw/posts/904d754/)
+- [2026-12-07 網站更新](https://blusewill.top/zh-tw/posts/6adddee/)
+- [小品的人際關係怎樣？](https://blusewill.top/zh-tw/posts/6b614fa/)
 - [UTFG 2027 房價比較](https://blusewill.top/zh-tw/posts/85a8997/)
 - [認親列表](https://blusewill.top/zh-tw/posts/0f04541/)
-- [VPS 應該要買哪家？](https://blusewill.top/zh-tw/posts/cede28f/)
-- [如何保護一個在公網上面的伺服器！](https://blusewill.top/zh-tw/posts/4112316/)
-- [Firefox 的吉祥物 Kit](https://blusewill.top/zh-tw/posts/14042f5/)
 ### 📫 How to reach me:
   - Youtube   : <https://youtube.com/@blusewill>
   - Twitch    : <https://twitch.tv/blusewill>
