@@ -30,11 +30,11 @@
 - [igagansingh/astro-wanderer](https://github.com/igagansingh/astro-wanderer) - A personal site theme for Astro — portfolio, blog, and travel photo galleries in one quiet, fast template. Built with opencode.
 ### 📰 Recent Blog Posts
 
+- [OverClocked Remix](https://blusewill.top/zh-tw/posts/359447a/)
 - [RSS](https://blusewill.top/zh-tw/posts/904d754/)
 - [2026-12-07 網站更新](https://blusewill.top/zh-tw/posts/6adddee/)
 - [小品的人際關係怎樣？](https://blusewill.top/zh-tw/posts/6b614fa/)
 - [UTFG 2027 房價比較](https://blusewill.top/zh-tw/posts/85a8997/)
-- [認親列表](https://blusewill.top/zh-tw/posts/0f04541/)
 ### 📫 How to reach me:
   - Youtube   : <https://youtube.com/@blusewill>
   - Twitch    : <https://twitch.tv/blusewill>
