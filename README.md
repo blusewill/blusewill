@@ -23,11 +23,11 @@
 - [Streamer.bot 1.0.0 Article Update](https://github.com/blusewill/website/pull/9) on [blusewill/website](https://github.com/blusewill/website)
 ### ⭐ Recent Stars
 
+- [OakVideoEditorCommunity/oak-editor](https://github.com/OakVideoEditorCommunity/oak-editor) - A professional video editor for Linux, macOS and Windows. Old repo is here: OakVideoEditorCommunity/oak
 - [moq-dev/moq](https://github.com/moq-dev/moq) - Media over QUIC: Real-time latency at massive scale
 - [irlserver/obs-irl-source](https://github.com/irlserver/obs-irl-source) - OBS plugin for receiving live IRL streams over SRT, RTMP, RIST or any FFmpeg-supported protocol.
 - [e04/go-irl](https://github.com/e04/go-irl) - A modern SRTLA Server for Windows, mac and Linux
 - [slorelee/wimbuilder2](https://github.com/slorelee/wimbuilder2) - wimbuilder with new UI &amp; new syntax (hta&#43;bat&#43;vbs&#43;js)
-- [igagansingh/astro-wanderer](https://github.com/igagansingh/astro-wanderer) - A personal site theme for Astro — portfolio, blog, and travel photo galleries in one quiet, fast template. Built with opencode.
 ### 📰 Recent Blog Posts
 
 - [fursuit.tw](https://blusewill.top/zh-tw/posts/b97a455/)
